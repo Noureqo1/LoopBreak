@@ -1,0 +1,6 @@
+# DriftOff is local-first: no usage statistics are sent anywhere.
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"  # hides the "Deploy" button

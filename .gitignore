@@ -17,3 +17,6 @@ dist/
 # Editors
 .vscode/
 .idea/
+
+# Personal check-in log (stays on this machine)
+data/my_log.csv

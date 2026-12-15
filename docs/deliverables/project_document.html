@@ -1,0 +1,508 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DriftOff project document</title>
+<!--
+  Source of DriftOff_Project_Document.pdf. Edit this file, then re-print it (no internet needed):
+  "C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --headless --no-pdf-header-footer
+      --print-to-pdf="<abs path>\DriftOff_Project_Document.pdf" "file:///<abs path>/project_document.html"
+  Every number here comes from docs/REPORT.md, which comes from the repo scripts (make report-figs, make engine).
+-->
+<style>
+  @page { size: A4; margin: 20mm 18mm 20mm 18mm; }
+  :root {
+    --ink: #1b1f2e; --muted: #5a6072; --rule: #d9dce5; --tint: #f3f4f8;
+    --indigo: #232a5c; --teal: #127c7a; --coral: #c8553d;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { margin: 0; background: #fff; color: var(--ink);
+         font: 10.5pt/1.5 Cambria, "Times New Roman", serif; }
+  h1, h2, h3, .sans { font-family: Calibri, Arial, sans-serif; }
+  h2 { font-size: 16pt; color: var(--indigo); margin: 0 0 8pt; padding-top: 2pt; break-after: avoid; }
+  h3 { font-size: 12pt; color: var(--indigo); margin: 14pt 0 4pt; break-after: avoid; }
+  p { margin: 0 0 7pt; text-align: justify; hyphens: auto; }
+  ul, ol { margin: 0 0 8pt; padding-left: 18pt; }
+  li { margin-bottom: 3pt; }
+  section { margin-top: 22pt; }
+  section.newpage { break-before: page; margin-top: 0; }
+  .m { font-style: italic; white-space: nowrap; }
+  .m .r { font-style: normal; }
+  code, pre { font-family: Consolas, "Courier New", monospace; font-size: 9pt; }
+  code { background: var(--tint); padding: 0 2pt; border-radius: 2pt; }
+  pre { background: var(--tint); padding: 7pt 9pt; border-radius: 4pt; margin: 0 0 9pt;
+        white-space: pre; break-inside: avoid; line-height: 1.35; }
+  .eq { text-align: center; margin: 6pt 0 9pt; font-style: italic; }
+  table { border-collapse: collapse; width: 100%; margin: 4pt 0 10pt; font-size: 9.5pt;
+          break-inside: avoid; font-family: Calibri, Arial, sans-serif; }
+  th, td { border-bottom: 1px solid var(--rule); padding: 3.5pt 6pt; text-align: left; vertical-align: top; }
+  th { background: var(--tint); color: var(--indigo); font-weight: 700; }
+  td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
+  figure { margin: 6pt 0 12pt; text-align: center; break-inside: avoid; }
+  figure img { max-width: 100%; }
+  figure.half img { width: 78%; }
+  figcaption { font-size: 9pt; color: var(--muted); margin-top: 3pt; font-family: Calibri, Arial, sans-serif; }
+  .callout { background: #eef6f5; border-radius: 6pt; padding: 8pt 11pt; margin: 6pt 0 10pt; break-inside: avoid; }
+  .callout.warn { background: #fbefec; }
+  .callout b { color: var(--indigo); }
+
+  /* Cover page */
+  .cover { height: 255mm; display: flex; flex-direction: column; }
+  .cover .inst { font: 600 12pt Calibri, Arial, sans-serif; color: var(--muted); letter-spacing: .04em; text-transform: uppercase; }
+  .cover .course { font: 400 12pt Calibri, Arial, sans-serif; color: var(--muted); margin-top: 2pt; }
+  .cover .band { margin-top: 48mm; background: var(--indigo); color: #fff; border-radius: 10pt; padding: 22pt 24pt; }
+  .cover .band .kicker { font: 600 10pt Calibri, Arial, sans-serif; color: #9fd8d3; letter-spacing: .08em; text-transform: uppercase; }
+  .cover h1 { font-size: 34pt; margin: 6pt 0 4pt; line-height: 1.05; }
+  .cover .sub { font-size: 14pt; color: #dfe3f5; line-height: 1.35; }
+  .cover .team { margin-top: 18mm; }
+  .cover .team h3 { margin: 0 0 6pt; }
+  .cover table { font-size: 11pt; width: 70%; }
+  .cover .date { margin-top: auto; font: 10pt Calibri, Arial, sans-serif; color: var(--muted); }
+
+  ol.toc-list { list-style: none; padding: 0; font: 11pt/1.9 Calibri, Arial, sans-serif; }
+  ol.toc-list li { border-bottom: 1px dotted var(--rule); margin: 0; }
+  ol.toc-list li span { color: var(--muted); display: inline-block; width: 26pt; }
+  .abstract { font-size: 11pt; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 10pt; break-inside: avoid; }
+  .card { background: var(--tint); border-radius: 6pt; padding: 8pt 10pt; }
+  .card h4 { margin: 0 0 3pt; font: 700 10.5pt Calibri, Arial, sans-serif; color: var(--indigo); }
+  .left p { text-align: left; }
+  .card p { margin: 0; font-size: 9.5pt; text-align: left; }
+</style>
+</head>
+<body>
+
+<!-- ============================ COVER ============================ -->
+<div class="cover">
+  <div class="inst">Zewail City of Science, Technology and Innovation</div>
+  <div class="course">Discrete Mathematics &middot; Course Project</div>
+
+  <div class="band">
+    <div class="kicker">Project document</div>
+    <h1>DriftOff</h1>
+    <div class="sub">Markov Chains and the Perron&ndash;Frobenius Theorem<br>Applied to Daily Attention</div>
+  </div>
+
+  <div class="team">
+    <h3>Team members</h3>
+    <table>
+      <thead><tr><th>Name</th><th>Student ID</th></tr></thead>
+      <tbody>
+        <tr><td>Nour eldin Mohamed</td><td>20220131</td></tr>
+        <tr><td>Jana Mohamed</td><td>202402234</td></tr>
+        <tr><td>Riham Fouad</td><td>202202188</td></tr>
+        <tr><td>Sama Osama</td><td>202401136</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="date">December 2026</div>
+</div>
+
+<!-- ============================ CONTENTS ============================ -->
+<section class="newpage">
+  <h2>Contents</h2>
+  <ol class="toc-list">
+    <li><span></span>Abstract</li>
+    <li><span>1</span>Introduction: why transitions, not totals</li>
+    <li><span>2</span>Markov chains: definitions</li>
+    <li><span>3</span>The Perron&ndash;Frobenius theorem for stochastic matrices</li>
+    <li><span>4</span>From a log to advice: the application</li>
+    <li><span>5</span>Validation</li>
+    <li><span>6</span>The app and its architecture</li>
+    <li><span>7</span>Limitations</li>
+    <li><span>8</span>Conclusion</li>
+    <li><span></span>References</li>
+    <li><span></span>Appendix: reproducing every number</li>
+  </ol>
+
+  <h2 style="margin-top:22pt">Abstract</h2>
+  <div class="abstract">
+    <p>We model a person's waking day as a sequence of activity states sampled every 5 minutes (<i>Deep Work, Quick
+    Check, Social Feed, Doomscroll Loop, Rest</i>) and estimate the transition matrix <span class="m">P</span> of a
+    finite Markov chain from their log. The Perron&ndash;Frobenius (PF) theorem then gives three things that
+    screen-time totals cannot:</p>
+    <ol>
+      <li>the long-run share of time in each activity (the stationary distribution <span class="m">&pi;</span>);</li>
+      <li>how sticky distraction loops are and how fast the person recovers (dwell times, the spectral gap
+        <span class="m"><span class="r">1 &minus; |</span>&lambda;<sub>2</sub><span class="r">|</span></span>, and mean first-passage times);</li>
+      <li>which single habit change buys back the most focus time (exact and first-order perturbation of <span class="m">&pi;</span>).</li>
+    </ol>
+    <p>We check every claim of the theorem by computation, show that it fails when its hypotheses fail, validate the
+    estimator on synthetic data with a known answer, and wrap the engine in a local-first app for non-technical users.
+    The headline finding on our demo profile: <b>making a doomscroll loop easier to leave is worth more than five times as
+    much focus time as adding friction at its entrance.</b></p>
+  </div>
+</section>
+
+<!-- ============================ 1 INTRO ============================ -->
+<section class="newpage">
+  <h2>1. Introduction: why transitions, not totals</h2>
+  <p>Screen-time dashboards report totals: two hours on social media today. Totals hide <i>how</i> the time was spent.
+  Consider two people who each spend 2 h/day on social media:</p>
+  <div class="two">
+    <div class="card"><h4>Person A: many short slips</h4>
+      <p>Opens the phone for a <i>Quick Check</i>, glances at the feed for a few minutes, returns to work. Many entries, short stays.</p></div>
+    <div class="card"><h4>Person B: one sticky loop</h4>
+      <p>Enters a <i>Doomscroll Loop</i> with an 85&nbsp;% chance of staying put each 5-minute step. Few entries, very long stays.</p></div>
+  </div>
+  <p style="margin-top:8pt">Their totals are identical, but the fix for each is different. The quantity that tells them
+  apart is the <b>next-step probability</b> <span class="m">P<sub>ij</sub> <span class="r">= Pr(next =</span> j <span class="r">| now =</span> i<span class="r">)</span></span>.
+  It exposes the <i>gateway triggers</i> (what pulls you in), the <i>stickiness</i> of a loop (a large
+  <span class="m">P<sub>ii</sub></span>), and the <i>high-leverage fixes</i> (add friction on <i>Quick Check &rarr; Social Feed</i>,
+  or make the loop easier to leave).</p>
+  <p><b>DriftOff</b> is a lightweight, local-first habit app built on this idea. It models a day as a Markov chain and
+  uses the Perron&ndash;Frobenius theorem behind the scenes to show, in plain English, where time really goes in the long
+  run, how sticky distraction loops are, and which single habit tweak reclaims the most focus time. The theorem is the
+  point: every number the app shows is a quantity the theorem guarantees or lets us compute.</p>
+
+  <h3>The model at a glance</h3>
+  <ul>
+    <li><b>States:</b> <i>Deep Work, Quick Check, Social Feed, Doomscroll Loop, Rest</i> (configurable).</li>
+    <li><b>Time:</b> the day is cut into fixed 5-minute slots, one state per slot. A 16-hour waking day is 192 steps.
+      Fixed slots make "<span class="m">&pi;<sub>i</sub> &times; <span class="r">waking hours</span></span> = expected hours in state <span class="m">i</span>" a meaningful statement.</li>
+    <li><b>Transition matrix:</b> count consecutive pairs (current &rarr; next) in the log and normalise each row,
+      with additive smoothing (&sect;4.1).</li>
+  </ul>
+
+  <!-- ============================ 2 DEFINITIONS ============================ -->
+  <section>
+  <h2>2. Markov chains: definitions</h2>
+  <p><b>States.</b> A finite set <span class="m">S <span class="r">= {1, &hellip;,</span> n<span class="r">}</span></span>, here <span class="m">n <span class="r">= 5</span></span>.
+  Because slots have a fixed length, "fraction of steps in state <span class="m">i</span>" equals "fraction of time in state <span class="m">i</span>".</p>
+  <p><b>Markov chain.</b> A sequence <span class="m">X<sub>0</sub>, X<sub>1</sub>, &hellip;</span> with values in <span class="m">S</span> such that</p>
+  <p class="eq">Pr(X<sub>t+1</sub> = j | X<sub>t</sub> = i, X<sub>t&minus;1</sub>, &hellip;, X<sub>0</sub>) = Pr(X<sub>t+1</sub> = j | X<sub>t</sub> = i) = P<sub>ij</sub></p>
+  <p>(memoryless and time-homogeneous).</p>
+  <p><b>Transition matrix.</b> <span class="m">P <span class="r">= (</span>P<sub>ij</sub><span class="r">)</span></span> is <b>row-stochastic</b>:
+  <span class="m">P<sub>ij</sub> <span class="r">&ge; 0</span></span> and <span class="m"><span class="r">&Sigma;</span><sub>j</sub> P<sub>ij</sub> <span class="r">= 1</span></span> for every row.
+  If <span class="m">&mu;<sub>t</sub></span> is the row vector of probabilities at step <span class="m">t</span>, then
+  <span class="m">&mu;<sub>t+1</sub><sup>T</sup> = &mu;<sub>t</sub><sup>T</sup>P</span> and <span class="m">&mu;<sub>t</sub><sup>T</sup> = &mu;<sub>0</sub><sup>T</sup>P<sup>t</sup></span>.</p>
+  <p><b>Transition graph.</b> A directed graph <span class="m">G<span class="r">(</span>P<span class="r">)</span></span> on <span class="m">S</span> with an edge
+  <span class="m">i &rarr; j</span> whenever <span class="m">P<sub>ij</sub> <span class="r">&gt; 0</span></span>. Graph language gives the two hypotheses of the theorem:</p>
+  <ul>
+    <li><span class="m">P</span> is <b>irreducible</b> if <span class="m">G<span class="r">(</span>P<span class="r">)</span></span> is strongly connected: every state can reach every other state.</li>
+    <li>The <b>period</b> of state <span class="m">i</span> is <span class="m"><span class="r">gcd{</span>k <span class="r">&ge; 1 : (</span>P<sup>k</sup><span class="r">)</span><sub>ii</sub> <span class="r">&gt; 0}</span></span>.
+      An irreducible chain is <b>aperiodic</b> if the period is 1 (one self-loop <span class="m">P<sub>ii</sub> <span class="r">&gt; 0</span></span> is enough).</li>
+    <li><span class="m">P</span> is <b>primitive</b> if some power is strictly positive, <span class="m">P<sup>k</sup> <span class="r">&gt; 0</span></span>.
+      For a non-negative matrix, primitive &hArr; irreducible <b>and</b> aperiodic. Wielandt's bound says it is enough to test
+      <span class="m">k <span class="r">= (</span>n <span class="r">&minus; 1)</span><sup>2</sup> <span class="r">+ 1</span></span> (<span class="m">k <span class="r">= 17</span></span> for <span class="m">n <span class="r">= 5</span></span>).</li>
+  </ul>
+  <p><b>Stationary distribution.</b> A probability row vector <span class="m">&pi;</span> (<span class="m">&pi; <span class="r">&ge; 0</span></span>, <span class="m"><span class="r">&Sigma;</span>&pi;<sub>i</sub> <span class="r">= 1</span></span>)
+  with <span class="m">&pi;<sup>T</sup>P = &pi;<sup>T</sup></span>. So <span class="m">&pi;</span> is a <b>left</b> eigenvector of <span class="m">P</span> for eigenvalue 1 (an eigenvector of <span class="m">P<sup>T</sup></span>).
+  The right eigenvector for 1 is just <span class="m"><b class="r">1</b></span>, since <span class="m">P<b class="r">1</b> = <b class="r">1</b></span> says the rows sum to 1, and it carries no information.</p>
+  </section>
+</section>
+
+<!-- ============================ 3 PF ============================ -->
+<section>
+  <h2>3. The Perron&ndash;Frobenius theorem for stochastic matrices</h2>
+  <p><b>Theorem.</b> Let <span class="m">P</span> be an <span class="m">n &times; n</span> row-stochastic matrix.</p>
+  <table>
+    <thead><tr><th style="width:74%">Claim</th><th>Hypothesis needed</th></tr></thead>
+    <tbody>
+      <tr><td>(a) The spectral radius is <span class="m">&rho;<span class="r">(</span>P<span class="r">) = 1</span></span>, and 1 is an eigenvalue (<span class="m">P<b class="r">1</b> = <b class="r">1</b></span>).</td><td>stochastic</td></tr>
+      <tr><td>(b) There is a stationary distribution <span class="m">&pi; <span class="r">&ge; 0</span></span>.</td><td>stochastic</td></tr>
+      <tr><td>(c) <span class="m">&lambda; <span class="r">= 1</span></span> is a <b>simple</b> eigenvalue and <span class="m">&pi;</span> is <b>unique</b> and <b>strictly positive</b>.</td><td><b>irreducible</b></td></tr>
+      <tr><td>(d) Every other eigenvalue has <span class="m"><span class="r">|</span>&lambda;<span class="r">| &lt; 1</span></span> (strict dominance).</td><td><b>primitive</b></td></tr>
+      <tr><td>(e) For every start <span class="m">&mu;<sub>0</sub></span>: <span class="m"><span class="r">&Vert;</span>&mu;<sub>0</sub><sup>T</sup>P<sup>k</sup> &minus; &pi;<sup>T</sup><span class="r">&Vert; = O(|</span>&lambda;<sub>2</sub><span class="r">|</span><sup>k</sup><span class="r">)</span></span> (up to a polynomial factor if <span class="m">&lambda;<sub>2</sub></span> is defective).</td><td>primitive</td></tr>
+      <tr><td>(f) Ergodic theorem: the long-run fraction of steps spent in <span class="m">i</span> tends to <span class="m">&pi;<sub>i</sub></span> almost surely.</td><td>irreducible</td></tr>
+    </tbody>
+  </table>
+
+  <h3>Proof sketch</h3>
+  <p style="font-size:9.5pt;color:var(--muted)">Full proofs: Seneta, <i>Non-negative Matrices and Markov Chains</i>, ch. 1; Horn &amp; Johnson, <i>Matrix Analysis</i>, ch. 8.</p>
+  <ul>
+    <li><b>(a)</b> For any eigenpair <span class="m">Pv = &lambda;v</span>, take <span class="m">i</span> with <span class="m"><span class="r">|</span>v<sub>i</sub><span class="r">|</span></span> maximal:
+      <span class="m"><span class="r">|</span>&lambda;<span class="r">||</span>v<sub>i</sub><span class="r">| = |&Sigma;</span><sub>j</sub> P<sub>ij</sub>v<sub>j</sub><span class="r">| &le; &Sigma;</span><sub>j</sub> P<sub>ij</sub><span class="r">|</span>v<sub>i</sub><span class="r">| = |</span>v<sub>i</sub><span class="r">|</span></span>,
+      so <span class="m"><span class="r">|</span>&lambda;<span class="r">| &le; 1</span></span>. And <span class="m">P<b class="r">1</b> = <b class="r">1</b></span>.</li>
+    <li><b>(b)</b> <span class="m">&mu; &#8614; &mu;<sup>T</sup>P</span> maps the probability simplex (compact and convex) into itself, so Brouwer's
+      fixed-point theorem gives a fixed point. (Alternatively, take a limit point of the Ces&agrave;ro averages
+      <span class="m"><span class="r">(1/</span>K<span class="r">) &Sigma;</span><sub>k&lt;K</sub> &mu;<sub>0</sub><sup>T</sup>P<sup>k</sup></span>.)</li>
+    <li><b>(c) positivity.</b> Suppose <span class="m">&pi;<sub>j</sub> <span class="r">= 0</span></span>. Then <span class="m"><span class="r">0 =</span> &pi;<sub>j</sub> <span class="r">= &Sigma;</span><sub>i</sub> &pi;<sub>i</sub>P<sub>ij</sub></span>,
+      and every term is &ge; 0, so <span class="m">&pi;<sub>i</sub> <span class="r">= 0</span></span> for every <span class="m">i</span> with an edge <span class="m">i &rarr; j</span>.
+      Repeating backwards along edges and using strong connectivity gives <span class="m">&pi; <span class="r">= 0</span></span>, which contradicts <span class="m"><span class="r">&Sigma;</span>&pi;<sub>i</sub> <span class="r">= 1</span></span>.</li>
+    <li><b>(c) uniqueness.</b> If <span class="m">&pi;</span> and <span class="m">&pi;&prime;</span> are both stationary, let
+      <span class="m">c <span class="r">= min</span><sub>i</sub> &pi;<sub>i</sub>/&pi;&prime;<sub>i</sub></span> and <span class="m">w = &pi; &minus; c&pi;&prime;</span>. Then <span class="m">w <span class="r">&ge; 0</span></span>,
+      <span class="m">w<sup>T</sup>P = w<sup>T</sup></span> and <span class="m">w</span> has a zero entry. By the positivity argument <span class="m">w <span class="r">= 0</span></span>,
+      so <span class="m">&pi; = c&pi;&prime;</span>, and normalising gives <span class="m">c <span class="r">= 1</span></span>.</li>
+    <li><b>(d)</b> Let <span class="m">A = P<sup>k</sup> <span class="r">&gt; 0</span></span>. In the argument of (a) applied to <span class="m">A</span>, equality forces every
+      <span class="m"><span class="r">|</span>v<sub>j</sub><span class="r">|</span></span> to equal <span class="m"><span class="r">|</span>v<sub>i</sub><span class="r">|</span></span> with a common phase, so <span class="m">v</span> is constant: the only eigenvalue of
+      <span class="m">A</span> on the unit circle is 1. If <span class="m">P</span> had an eigenvalue <span class="m">&lambda;</span> with <span class="m"><span class="r">|</span>&lambda;<span class="r">| = 1</span></span>, then
+      <span class="m">&lambda;<sup>k</sup> <span class="r">= 1</span></span>; since <span class="m">P<sup>k+1</sup> <span class="r">&gt; 0</span></span> too, <span class="m">&lambda;<sup>k+1</sup> <span class="r">= 1</span></span>, hence <span class="m">&lambda; <span class="r">= 1</span></span>.</li>
+    <li><b>(e)</b> Write <span class="m">&mu;<sub>0</sub><sup>T</sup> = &pi;<sup>T</sup> <span class="r">+ &Sigma;</span><sub>r&ge;2</sub> c<sub>r</sub>u<sub>r</sub><sup>T</sup></span> in the left eigenbasis. Then
+      <span class="m">&mu;<sub>0</sub><sup>T</sup>P<sup>k</sup> &minus; &pi;<sup>T</sup> <span class="r">= &Sigma;</span><sub>r&ge;2</sub> c<sub>r</sub>&lambda;<sub>r</sub><sup>k</sup>u<sub>r</sub><sup>T</sup></span>, dominated by
+      <span class="m"><span class="r">|</span>&lambda;<sub>2</sub><span class="r">|</span><sup>k</sup></span>.</li>
+  </ul>
+
+  <h3>3.1 Verified by computation</h3>
+  <p>We use the <i>Afternoon Doomscroller</i> matrix (rows: now, columns: next):</p>
+  <table style="width:78%;margin-left:auto;margin-right:auto">
+    <thead><tr><th>now \ next</th><th class="n">Deep Work</th><th class="n">Quick Check</th><th class="n">Social Feed</th><th class="n">Doomscroll</th><th class="n">Rest</th></tr></thead>
+    <tbody>
+      <tr><th>Deep Work</th><td class="n">0.80</td><td class="n">0.10</td><td class="n">0.03</td><td class="n">0.02</td><td class="n">0.05</td></tr>
+      <tr><th>Quick Check</th><td class="n">0.20</td><td class="n">0.30</td><td class="n">0.30</td><td class="n">0.15</td><td class="n">0.05</td></tr>
+      <tr><th>Social Feed</th><td class="n">0.05</td><td class="n">0.10</td><td class="n">0.40</td><td class="n">0.40</td><td class="n">0.05</td></tr>
+      <tr><th>Doomscroll</th><td class="n">0.02</td><td class="n">0.03</td><td class="n">0.10</td><td class="n">0.85</td><td class="n">0.00</td></tr>
+      <tr><th>Rest</th><td class="n">0.30</td><td class="n">0.10</td><td class="n">0.10</td><td class="n">0.10</td><td class="n">0.40</td></tr>
+    </tbody>
+  </table>
+  <table>
+    <thead><tr><th style="width:52%">Check (<code>scripts/pf_demo.py</code>)</th><th>Result</th></tr></thead>
+    <tbody>
+      <tr><td>stochastic; strongly connected (irreducible); <span class="m">P<sup>17</sup> <span class="r">&gt; 0</span></span> (primitive)</td><td>yes; yes; yes</td></tr>
+      <tr><td>eigenvalue moduli</td><td>1, 0.8344, 0.4342, 0.3264, 0.1550 &mdash; exactly one of modulus 1</td></tr>
+      <tr><td><span class="m">&pi;</span> from the left eigenvector, a linear solve, and power iteration</td><td>[0.2231, 0.0798, 0.1433, 0.5166, 0.0372] for all three; agree to 2.6&times;10<sup>&minus;15</sup></td></tr>
+      <tr><td><span class="m">&pi; <span class="r">&gt; 0</span></span>, <span class="m"><span class="r">&Sigma;</span>&pi; <span class="r">= 1</span></span>, <span class="m">&pi;<sup>T</sup>P = &pi;<sup>T</sup></span></td><td>yes, yes, yes</td></tr>
+      <tr><td>ratio of consecutive errors <span class="m"><span class="r">&Vert;</span>&mu;<sub>0</sub><sup>T</sup>P<sup>k</sup> &minus; &pi;<span class="r">&Vert;</span><sub>1</sub></span></td><td>0.8344 = <span class="m"><span class="r">|</span>&lambda;<sub>2</sub><span class="r">|</span></span></td></tr>
+    </tbody>
+  </table>
+  <p>So this person spends <b>51.7&nbsp;% of the day, about 8.3&nbsp;h, in the Doomscroll Loop</b> in the long run. Starting
+  from the Doomscroll Loop, the distance to <span class="m">&pi;</span> falls geometrically at rate <span class="m"><span class="r">|</span>&lambda;<sub>2</sub><span class="r">|</span></span> (Figure 1).</p>
+  <figure class="half"><img src="../figs/pf_convergence.png" alt="Log-scale plot: distance to pi falls on a straight line with slope log 0.834">
+    <figcaption>Figure 1. <span class="m"><span class="r">&Vert;</span>e<sub><span class="r">Doomscroll</span></sub>P<sup>k</sup> &minus; &pi;<span class="r">&Vert;</span><sub>1</sub></span> on a log scale. The slope matches <span class="m"><span class="r">log |</span>&lambda;<sub>2</sub><span class="r">|</span></span>.</figcaption></figure>
+
+  <h3>3.2 When the hypotheses fail</h3>
+  <div class="two">
+    <div class="card"><h4>Periodic: [[0,1],[1,0]]</h4>
+      <p>Irreducible, but the period is 2. The eigenvalues are 1 and &minus;1, so there is no strict dominance.
+      <i>&pi;</i> = [&frac12;, &frac12;] exists and is unique, but <i>e</i><sub>0</sub><i>P<sup>k</sup></i> alternates [1,0], [0,1], &hellip;
+      forever. (d)&ndash;(e) really need aperiodicity.</p></div>
+    <div class="card"><h4>Reducible: [[1,0],[&frac12;,&frac12;]]</h4>
+      <p>State 0 is absorbing. The only stationary vector is [1, 0], which is not strictly positive.
+      (c) really needs irreducibility.</p></div>
+  </div>
+  <p style="margin-top:8pt">The engine checks these hypotheses at runtime (<code>markov.check_hypotheses</code>) and raises a
+  <code>HypothesisError</code> rather than returning a meaningless number.</p>
+</section>
+
+<!-- ============================ 4 APPLICATION ============================ -->
+<section>
+  <h2>4. From a log to advice: the application</h2>
+  <h3>4.1 Estimating <span class="m">P</span></h3>
+  <p>Count consecutive pairs inside each logged session, <span class="m">c<sub>ij</sub> <span class="r">= #{</span>t <span class="r">:</span> X<sub>t</sub> = i, X<sub>t+1</sub> = j<span class="r">}</span></span>, and
+  normalise each row with additive (Laplace) smoothing:</p>
+  <p class="eq">P&#770;<sub>ij</sub> = (c<sub>ij</sub> + &alpha;) / (&Sigma;<sub>j</sub> c<sub>ij</sub> + n&alpha;),&nbsp;&nbsp;<span style="font-style:normal">default</span> &alpha; = 0.5.</p>
+  <p>Without smoothing, a real log often breaks the hypotheses: a state that is never left gives a 0/0 row, and a
+  switch that is never observed becomes "impossible", which can make the chain reducible. With <span class="m">&alpha; <span class="r">&gt; 0</span></span>
+  every entry is positive, so <span class="m">P&#770;</span> is primitive and PF applies. The price is a bias towards uniform rows,
+  so the app always reports <span class="m">&alpha;</span> and a "model health" check. Gaps longer than 3&nbsp;h between check-ins are
+  treated as sleep or time away: the path is cut there and no transition is counted across the gap.</p>
+
+  <h3>4.2 What the user sees, and where it comes from</h3>
+  <table>
+    <thead><tr><th>User-facing quantity</th><th>Formula</th><th>PF hypothesis</th></tr></thead>
+    <tbody>
+      <tr><td>Hours per day in state <i>i</i></td><td><span class="m">&pi;<sub>i</sub> <span class="r">&times; 16 h</span></span></td><td>irreducible</td></tr>
+      <tr><td>Minutes per visit ("stickiness")</td><td><span class="m"><span class="r">1 / (1 &minus;</span> P<sub>ii</sub><span class="r">)</span></span> slots (geometric dwell)</td><td>stochastic</td></tr>
+      <tr><td>"Back every &hellip;"</td><td>mean return time <span class="m"><span class="r">1/</span>&pi;<sub>i</sub></span> (Kac)</td><td>irreducible</td></tr>
+      <tr><td>Bounce-back to Deep Work</td><td><span class="m">m<sub>ij</sub> <span class="r">= (</span>Z<sub>jj</sub> &minus; Z<sub>ij</sub><span class="r">)/</span>&pi;<sub>j</sub></span>, <span class="m">Z <span class="r">= (</span>I &minus; P <span class="r">+</span> <b class="r">1</b>&pi;<sup>T</sup><span class="r">)</span><sup>&minus;1</sup></span></td><td>irreducible</td></tr>
+      <tr><td>"Settles back into its usual rhythm in &hellip;"</td><td>relaxation time <span class="m"><span class="r">1 / (1 &minus; |</span>&lambda;<sub>2</sub><span class="r">|)</span></span> slots</td><td>primitive</td></tr>
+      <tr><td>Main way into a loop</td><td>largest long-run flow <span class="m">&pi;<sub>i</sub>P<sub>ij</sub></span>, <span class="m">i &ne; j</span></td><td>irreducible</td></tr>
+      <tr><td>Top fixes / what-if</td><td>exact <span class="m">&pi;&#771;</span> of <span class="m">P&#771; = P + E</span>; first order <span class="m">&pi;<sup>T</sup>EZ</span></td><td>irreducible before and after</td></tr>
+    </tbody>
+  </table>
+  <p><span class="m">m<sub>ij</sub></span> solves <span class="m">m<sub>ij</sub> <span class="r">= 1 + &Sigma;</span><sub>k&ne;j</sub> P<sub>ik</sub>m<sub>kj</sub></span>; the tests check it against a direct
+  solve of <span class="m"><span class="r">(</span>I &minus; Q<span class="r">)</span>t = <b class="r">1</b></span> on the sub-matrix <span class="m">Q</span> that leaves out the target state.</p>
+  <div class="callout"><b>Afternoon Doomscroller, in plain English.</b> A doomscroll lasts <b>33 min</b> per visit on average.
+  After one, it takes <b>124 min</b> on average to get back to Deep Work (85 min from Quick Check, 110 min from Social Feed,
+  62 min from Rest). The day settles back into its usual rhythm in about <b>6 slots, or 30 min</b>.</div>
+
+  <h3>4.3 The three archetypes</h3>
+  <p><code>driftoff/synthetic.py</code> defines three primitive archetype matrices, used as validation ground truth and as demo profiles.</p>
+  <table>
+    <thead><tr><th>Archetype</th><th class="n">Deep Work h/day</th><th class="n">Doomscroll h/day</th><th class="n">|&lambda;<sub>2</sub>|</th><th class="n">gap</th><th class="n">min per doomscroll</th><th class="n">Doomscroll &rarr; Deep Work</th></tr></thead>
+    <tbody>
+      <tr><td>High-Focus Builder</td><td class="n">13.1</td><td class="n">0.1</td><td class="n">0.564</td><td class="n">0.436</td><td class="n">10</td><td class="n">17 min</td></tr>
+      <tr><td>Afternoon Doomscroller</td><td class="n">3.6</td><td class="n">8.3</td><td class="n">0.834</td><td class="n">0.166</td><td class="n">33</td><td class="n">124 min</td></tr>
+      <tr><td>Late-Night Rabbit Hole</td><td class="n">0.9</td><td class="n">12.4</td><td class="n">0.733</td><td class="n">0.267</td><td class="n">63</td><td class="n">303 min</td></tr>
+    </tbody>
+  </table>
+  <div class="callout warn"><b>An honest nuance.</b> The Rabbit Hole has the stickier loop and the much slower bounce-back
+  to Deep Work, yet the <i>larger</i> spectral gap. The gap measures how fast the chain forgets where it started and returns
+  to <i>its own</i> long-run mix. For the Rabbit Hole that mix is mostly doomscrolling, so it "recovers" quickly to a bad
+  place. The gap is therefore not a "recovery to focus" score: the app uses the mean first-passage time to the focus state
+  for that, and reports the relaxation time only as "how quickly your day settles back into its usual rhythm".</div>
+
+  <h3>4.4 Habit levers (perturbation)</h3>
+  <p>A lever moves probability <span class="m">&delta;</span> inside one row <span class="m">i</span>, from column <i>src</i> to column <i>dst</i>:
+  <span class="m">P&#771; = P + E</span> with <span class="m">E<sub>i,src</sub> <span class="r">= &minus;</span>&delta;</span> and <span class="m">E<sub>i,dst</sub> <span class="r">= +</span>&delta;</span>.
+  Every row of <span class="m">E</span> sums to 0, so <span class="m">P&#771;</span> stays stochastic; entries stay &ge; 0 because <span class="m">&delta;</span> is clipped to <span class="m">P<sub>i,src</sub></span>.</p>
+  <p><b>Exact identity.</b> From <span class="m">&pi;&#771;<sup>T</sup> = &pi;&#771;<sup>T</sup><span class="r">(</span>P + E<span class="r">)</span></span> we get
+  <span class="m">&pi;&#771;<sup>T</sup><span class="r">(</span>I &minus; P<span class="r">)</span> = &pi;&#771;<sup>T</sup>E</span>. Multiplying by <span class="m">Z</span> and using
+  <span class="m"><span class="r">(</span>I &minus; P<span class="r">)</span>Z = I &minus; <b class="r">1</b>&pi;<sup>T</sup></span> and <span class="m">&pi;&#771;<sup>T</sup><b class="r">1</b> <span class="r">= 1</span></span> gives</p>
+  <p class="eq">&pi;&#771;<sup>T</sup> &minus; &pi;<sup>T</sup> = &pi;&#771;<sup>T</sup>EZ <span style="font-style:normal">(exact), and therefore</span> d&pi;<sup>T</sup> &asymp; &pi;<sup>T</sup>EZ <span style="font-style:normal">(first order).</span></p>
+  <p>The ranker (<code>levers.rank_levers</code>) tries every <span class="m"><span class="r">(</span>i, src, dst<span class="r">)</span></span> with <span class="m">&delta; <span class="r">= 0.05</span></span>
+  (96 candidate moves for the Doomscroller) and ranks them by the <b>exact</b> gain in the Deep Work share.</p>
+  <table>
+    <thead><tr><th class="n">Rank</th><th>Lever (plain English, from <code>make levers</code>)</th><th class="n">exact &Delta;&pi;<sub>DW</sub></th><th class="n">first order</th><th class="n">min/day</th></tr></thead>
+    <tbody>
+      <tr><td class="n">1</td><td>In Doomscroll Loop, switch to Deep Work 5&nbsp;% more often instead of staying</td><td class="n">+0.1093</td><td class="n">+0.1429</td><td class="n">+105</td></tr>
+      <tr><td class="n">2</td><td>In Doomscroll Loop, go to Deep Work instead of Social Feed</td><td class="n">+0.1073</td><td class="n">+0.1272</td><td class="n">+103</td></tr>
+      <tr><td class="n">3</td><td>In Doomscroll Loop, switch to Rest 5&nbsp;% more often instead of staying</td><td class="n">+0.0575</td><td class="n">+0.0719</td><td class="n">+55</td></tr>
+      <tr><td class="n">5</td><td>In Deep Work, stay with it instead of drifting to Quick Check</td><td class="n">+0.0525</td><td class="n">+0.0425</td><td class="n">+50</td></tr>
+      <tr><td class="n">&ndash;</td><td>In Quick Check, go to Deep Work instead of Social Feed (friction on the feed)</td><td class="n">+0.0200</td><td class="n">+0.0196</td><td class="n">+19</td></tr>
+    </tbody>
+  </table>
+  <div class="callout"><b>Headline result.</b> Making the loop easier to leave beats adding friction at the gateway by more
+  than 5&times;. The "obvious" fix (<i>Quick Check &rarr; Social Feed</i>) is worth about 19 min/day; leaving the Doomscroll
+  Loop sooner is worth about 105 min/day, because the loop holds about half of <i>&pi;</i>.</div>
+  <figure class="half"><img src="../figs/lever_first_order.png" alt="First-order prediction versus exact recompute as delta grows">
+    <figcaption>Figure 2. First-order prediction (dashed) vs exact recompute (solid) as <i>&delta;</i> grows.</figcaption></figure>
+  <p>The first-order formula is excellent for the Quick Check lever (0.0196 vs 0.0200) but overshoots for the loop lever
+  (0.143 vs 0.109 at <span class="m">&delta; <span class="r">= 0.05</span></span>): the exact identity shows the error is
+  <span class="m"><span class="r">(</span>&pi;&#771; &minus; &pi;<span class="r">)</span><sup>T</sup>EZ</span>, which is large when <span class="m">&pi;</span> itself moves a lot.
+  As <span class="m">&delta; &rarr; <span class="r">0</span></span> the two agree: a finite-difference derivative matches <span class="m">&pi;<sup>T</sup>EZ</span> to a relative error of
+  10<sup>&minus;4</sup>. This is why the app ranks levers by the exact recompute and keeps the linear formula for explanation.</p>
+</section>
+
+<!-- ============================ 5 VALIDATION ============================ -->
+<section class="newpage">
+  <h2>5. Validation</h2>
+  <h3>5.1 Does the estimator recover a known chain?</h3>
+  <p>For each archetype we simulated <span class="m">N</span> slots from the true <span class="m">P</span>, estimated <span class="m">P&#770;</span> with
+  <span class="m">&alpha; <span class="r">= 0.5</span></span>, and averaged the error over 3 seeds (<code>make validate</code>). About 192 slots make one day.</p>
+  <table>
+    <thead><tr><th>Archetype</th><th class="n">N</th><th class="n">&asymp; days</th><th class="n">max abs error of P&#770;</th><th class="n">L1 error of &pi;&#770;</th><th class="n">error of |&lambda;&#770;<sub>2</sub>|</th></tr></thead>
+    <tbody>
+      <tr><td>High-Focus Builder</td><td class="n">500</td><td class="n">2.6</td><td class="n">0.264</td><td class="n">0.057</td><td class="n">0.064</td></tr>
+      <tr><td></td><td class="n">5 000</td><td class="n">26</td><td class="n">0.122</td><td class="n">0.015</td><td class="n">0.039</td></tr>
+      <tr><td></td><td class="n">50 000</td><td class="n">260</td><td class="n">0.030</td><td class="n">0.008</td><td class="n">0.020</td></tr>
+      <tr><td></td><td class="n">500 000</td><td class="n">2 604</td><td class="n">0.012</td><td class="n">0.002</td><td class="n">0.008</td></tr>
+      <tr><td>Afternoon Doomscroller</td><td class="n">500</td><td class="n">2.6</td><td class="n">0.115</td><td class="n">0.102</td><td class="n">0.030</td></tr>
+      <tr><td></td><td class="n">5 000</td><td class="n">26</td><td class="n">0.036</td><td class="n">0.028</td><td class="n">0.002</td></tr>
+      <tr><td></td><td class="n">50 000</td><td class="n">260</td><td class="n">0.011</td><td class="n">0.010</td><td class="n">0.002</td></tr>
+      <tr><td></td><td class="n">500 000</td><td class="n">2 604</td><td class="n">0.006</td><td class="n">0.003</td><td class="n">0.001</td></tr>
+      <tr><td>Late-Night Rabbit Hole</td><td class="n">500</td><td class="n">2.6</td><td class="n">0.189</td><td class="n">0.057</td><td class="n">0.061</td></tr>
+      <tr><td></td><td class="n">5 000</td><td class="n">26</td><td class="n">0.069</td><td class="n">0.025</td><td class="n">0.010</td></tr>
+      <tr><td></td><td class="n">50 000</td><td class="n">260</td><td class="n">0.016</td><td class="n">0.007</td><td class="n">0.004</td></tr>
+      <tr><td></td><td class="n">500 000</td><td class="n">2 604</td><td class="n">0.005</td><td class="n">0.002</td><td class="n">0.001</td></tr>
+    </tbody>
+  </table>
+  <figure><img src="../figs/estimator_error.png" alt="Three log-log panels: all errors shrink roughly like one over root N">
+    <figcaption>Figure 3. All three errors shrink roughly like <span class="m"><span class="r">1/&radic;</span>N</span>, the expected rate for counting estimates.</figcaption></figure>
+  <p>The worst row error of <span class="m">P&#770;</span> is driven by rarely visited states: the Builder almost never doomscrolls, so
+  that row has few observations. This is why the app counts the transitions out of every state and warns when any state
+  has fewer than 30 ("not enough data per row").</p>
+
+  <h3>5.2 Smoothing strength</h3>
+  <div class="two" style="grid-template-columns: 1fr 1fr; align-items:center">
+    <div class="left">
+      <p>Mean L1 error of <span class="m">&pi;&#770;</span> over 20 seeds, Afternoon Doomscroller:</p>
+      <table>
+        <thead><tr><th class="n">N</th><th class="n">&alpha;=0.01</th><th class="n">&alpha;=0.5</th><th class="n">&alpha;=2</th><th class="n">&alpha;=5</th></tr></thead>
+        <tbody>
+          <tr><td class="n">200</td><td class="n">0.226</td><td class="n"><b>0.213</b></td><td class="n">0.233</td><td class="n">0.312</td></tr>
+          <tr><td class="n">500</td><td class="n">0.150</td><td class="n"><b>0.146</b></td><td class="n">0.148</td><td class="n">0.189</td></tr>
+          <tr><td class="n">2 000</td><td class="n">0.073</td><td class="n"><b>0.072</b></td><td class="n">0.072</td><td class="n">0.081</td></tr>
+        </tbody>
+      </table>
+      <p>A little smoothing helps slightly and guarantees primitivity; heavy smoothing pulls <span class="m">P&#770;</span> towards uniform
+      rows and hurts. The effect fades as <span class="m">N</span> grows. <span class="m">&alpha; <span class="r">= 0.5</span></span> is the default.</p>
+    </div>
+    <figure style="margin:0"><img src="../figs/alpha_bias.png" alt="Error of pi-hat against N for four smoothing strengths">
+      <figcaption>Figure 4. Bias from smoothing strength <i>&alpha;</i>.</figcaption></figure>
+  </div>
+
+  <h3>5.3 Automated tests (138, <code>make test</code>)</h3>
+  <ul>
+    <li><span class="m">&pi;</span> from the left eigenvector agrees with a linear solve on 20 random chains (to 10<sup>&minus;10</sup>);
+      <span class="m">m<sub>ij</sub></span> agrees with an absorbing-chain solve.</li>
+    <li>The long-run frequencies of a simulated path converge to <span class="m">&pi;</span> (ergodic theorem).</li>
+    <li><b>The planted lever is found from data:</b> on a 50 000-slot simulated Doomscroller log, the ranker working on
+      <span class="m">P&#770;</span> alone finds the same top lever (leave the Doomscroll Loop for Deep Work).</li>
+    <li>Log import: forward-filling into slots, splitting at sleep gaps, skipping unknown activities with a note,
+      sorting out-of-order rows.</li>
+    <li>The UI: every demo profile renders without errors, the main view contains no math words, and moving a what-if
+      slider changes the payoff.</li>
+  </ul>
+</section>
+
+<!-- ============================ 6 APP ============================ -->
+<section>
+  <h2>6. The app and its architecture</h2>
+  <p>The system has four modules. The Markov chain lives only in the engine; the logger produces raw data and the UI only
+  displays what the engine returns. The engine imports only NumPy, NetworkX and the package itself, so it can be
+  unit-tested and reused by this report.</p>
+  <table>
+    <thead><tr><th class="n">#</th><th>Module</th><th>Uses Markov / PF?</th><th>Files</th></tr></thead>
+    <tbody>
+      <tr><td class="n">1</td><td><b>Logger / importer</b>: quick check-ins, CSV/JSON import, resampling to fixed slots, preset profiles</td><td>No (raw data)</td><td><code>io.py</code>, <code>scripts/checkin.py</code></td></tr>
+      <tr><td class="n">2</td><td><b>Markov &amp; PF engine</b>: counting, smoothing, <i>&pi;</i>, <i>&lambda;</i><sub>2</sub>/gap, dwell, first passage</td><td><b>Yes &mdash; the theorem lives here</b></td><td><code>markov.py</code>, <code>estimation.py</code>, <code>synthetic.py</code></td></tr>
+      <tr><td class="n">3</td><td><b>Habit-lever ranker</b>: try every tweak, rank by minutes of Deep Work gained</td><td>Yes (calls the engine)</td><td><code>levers.py</code></td></tr>
+      <tr><td class="n">4</td><td><b>Non-technical UI</b>: plain-English cards, before/after bars, what-if sliders</td><td>No (presentation)</td><td><code>app/main.py</code></td></tr>
+    </tbody>
+  </table>
+  <p><b>Tech stack.</b> Python 3.12, NumPy, pandas, NetworkX, Streamlit, Plotly, Matplotlib, pytest. Logs are local CSV/JSON
+  files; there is no cloud, no account, and no personal data leaves the machine.</p>
+
+  <h3>6.1 The four tabs</h3>
+  <div class="two">
+    <div class="card"><h4>Your pattern</h4><p>Model-health badge, hours per day, a heat-map of "what you do next",
+      the stickiest loop and its main entry, bounce-back times.</p></div>
+    <div class="card"><h4>Fix it</h4><p>Top 3 fixes in plain English, what-if sliders with before/after bars, and a
+      "try your own change" form.</p></div>
+    <div class="card"><h4>Check in</h4><p>One-tap logging of the current activity to a local file.</p></div>
+    <div class="card"><h4>Show the math</h4><p><i>P</i>, <i>&pi;</i>, eigenvalue moduli, hypothesis checks, <i>&alpha;</i>, and
+      first order vs exact for the top lever. The only place math words appear.</p></div>
+  </div>
+  <p style="margin-top:8pt">On the 14-day <i>Afternoon Doomscroller</i> demo log, which the app sees only as a CSV of
+  check-ins, it estimates 8.3 h/day of doomscrolling and 3.7 h/day of Deep Work, and finds the same top fix
+  (+113 min/day estimated vs +105 for the true <span class="m">P</span>). The difference is estimation error from two weeks of data.</p>
+
+  <!-- ============================ 7 LIMITATIONS ============================ -->
+  <section>
+  <h2>7. Limitations</h2>
+  <ul>
+    <li><b>Memoryless assumption.</b> The next activity is modelled as depending only on the current one. Real attention
+      depends on the time of day, on how long you have already been scrolling, and on outside events. A higher-order chain
+      or a time-inhomogeneous <span class="m">P<span class="r">(</span>t<span class="r">)</span></span> would capture more, at the cost of many more parameters.</li>
+    <li><b>Fixed slots.</b> Forward-filling 5-minute slots turns irregular check-ins into a regular path. Very short
+      switches inside one slot are lost, and a missed check-in stretches the previous activity.</li>
+    <li><b>Smoothing bias.</b> <span class="m">&alpha; <span class="r">&gt; 0</span></span> guarantees the PF hypotheses but invents a little probability for
+      switches that never happened. It matters most when data is thin, which is when the app shows its "early estimate" badge.</li>
+    <li><b>Self-reported states.</b> The five categories are coarse and subjective; logging itself may change behaviour.</li>
+    <li><b>Levers are what-ifs, not predictions.</b> A lever changes one probability with everything else held fixed;
+      a real habit change can shift several rows at once.</li>
+    <li><b>The spectral gap is not a focus score</b> (&sect;4.3). It measures the speed of return to the person's own long-run mix.</li>
+  </ul>
+  </section>
+
+  <!-- ============================ 8 CONCLUSION ============================ -->
+  <section>
+  <h2>8. Conclusion</h2>
+  <p>The Perron&ndash;Frobenius theorem turns a log of activity switches into three practical answers. Irreducibility
+  guarantees a unique, strictly positive long-run time mix <span class="m">&pi;</span>; primitivity guarantees that every day
+  converges to it at rate <span class="m"><span class="r">|</span>&lambda;<sub>2</sub><span class="r">|</span></span>; and the fundamental matrix <span class="m">Z</span> built from
+  <span class="m">&pi;</span> gives bounce-back times and the sensitivity of <span class="m">&pi;</span> to one habit change. We verified each claim
+  numerically, showed what breaks without each hypothesis, and validated the estimator on chains with a known answer.
+  The resulting app speaks plain English, checks the theorem's hypotheses at runtime instead of assuming them, and keeps
+  all data on the user's machine. Its most useful finding is counter-intuitive: for a doomscroller, the biggest win is
+  not blocking the entrance to the feed but making the loop easier to leave.</p>
+  </section>
+</section>
+
+<!-- ============================ REFERENCES ============================ -->
+<section>
+  <h2>References</h2>
+  <ol>
+    <li>E. Seneta, <i>Non-negative Matrices and Markov Chains</i>, 2nd ed., Springer, 1981.</li>
+    <li>R. A. Horn and C. R. Johnson, <i>Matrix Analysis</i>, 2nd ed., Cambridge University Press, 2013 (ch. 8).</li>
+    <li>J. G. Kemeny and J. L. Snell, <i>Finite Markov Chains</i>, Springer, 1976.</li>
+    <li>D. A. Levin, Y. Peres and E. L. Wilmer, <i>Markov Chains and Mixing Times</i>, 2nd ed., AMS, 2017.</li>
+    <li>C. D. Meyer, "The role of the group generalized inverse in the theory of finite Markov chains",
+      <i>SIAM Review</i> 17 (1975).</li>
+  </ol>
+
+  <h2 style="margin-top:20pt">Appendix: reproducing every number</h2>
+  <p>Every number in this document is produced by a script in the repository; none is typed by hand.</p>
+<pre>make setup         # once: create .venv and install everything
+make test          # 138 tests
+make report-figs   # Figures 1-4 and the tables in sections 3.1, 4.4, 5.1, 5.2
+make engine        # section 4.2 numbers (Afternoon Doomscroller)
+make app           # section 6: launch the local Streamlit app</pre>
+</section>
+
+</body>
+</html>

@@ -1,0 +1,647 @@
+timestamp,state
+2026-01-05 07:00,Rest
+2026-01-05 07:05,Quick Check
+2026-01-05 07:10,Doomscroll Loop
+2026-01-05 07:35,Social Feed
+2026-01-05 07:45,Doomscroll Loop
+2026-01-05 08:45,Doomscroll Loop
+2026-01-05 09:45,Doomscroll Loop
+2026-01-05 10:45,Doomscroll Loop
+2026-01-05 11:05,Social Feed
+2026-01-05 11:10,Doomscroll Loop
+2026-01-05 12:10,Doomscroll Loop
+2026-01-05 12:20,Quick Check
+2026-01-05 12:25,Doomscroll Loop
+2026-01-05 13:25,Doomscroll Loop
+2026-01-05 13:40,Social Feed
+2026-01-05 13:50,Doomscroll Loop
+2026-01-05 14:00,Quick Check
+2026-01-05 14:10,Deep Work
+2026-01-05 14:15,Quick Check
+2026-01-05 14:25,Deep Work
+2026-01-05 14:30,Rest
+2026-01-05 14:35,Social Feed
+2026-01-05 14:45,Quick Check
+2026-01-05 14:50,Social Feed
+2026-01-05 15:00,Doomscroll Loop
+2026-01-05 15:05,Deep Work
+2026-01-05 15:40,Social Feed
+2026-01-05 15:45,Rest
+2026-01-05 15:50,Deep Work
+2026-01-05 16:05,Quick Check
+2026-01-05 16:10,Deep Work
+2026-01-05 16:30,Social Feed
+2026-01-05 16:35,Doomscroll Loop
+2026-01-05 16:45,Social Feed
+2026-01-05 16:50,Rest
+2026-01-05 16:55,Doomscroll Loop
+2026-01-05 17:55,Doomscroll Loop
+2026-01-05 18:05,Social Feed
+2026-01-05 18:10,Doomscroll Loop
+2026-01-05 18:45,Deep Work
+2026-01-05 18:50,Social Feed
+2026-01-05 18:55,Doomscroll Loop
+2026-01-05 19:55,Doomscroll Loop
+2026-01-05 20:55,Doomscroll Loop
+2026-01-05 21:55,Doomscroll Loop
+2026-01-05 22:35,Quick Check
+2026-01-05 22:40,Doomscroll Loop
+2026-01-05 22:55,Doomscroll Loop
+2026-01-06 07:00,Rest
+2026-01-06 07:05,Quick Check
+2026-01-06 07:10,Deep Work
+2026-01-06 07:15,Quick Check
+2026-01-06 07:20,Deep Work
+2026-01-06 07:40,Social Feed
+2026-01-06 07:50,Doomscroll Loop
+2026-01-06 08:50,Doomscroll Loop
+2026-01-06 08:55,Quick Check
+2026-01-06 09:00,Doomscroll Loop
+2026-01-06 09:30,Rest
+2026-01-06 09:45,Quick Check
+2026-01-06 09:50,Social Feed
+2026-01-06 10:05,Quick Check
+2026-01-06 10:15,Social Feed
+2026-01-06 10:30,Quick Check
+2026-01-06 10:35,Social Feed
+2026-01-06 10:40,Doomscroll Loop
+2026-01-06 11:40,Doomscroll Loop
+2026-01-06 12:30,Social Feed
+2026-01-06 12:50,Doomscroll Loop
+2026-01-06 13:05,Social Feed
+2026-01-06 13:10,Doomscroll Loop
+2026-01-06 13:30,Quick Check
+2026-01-06 13:40,Doomscroll Loop
+2026-01-06 14:00,Social Feed
+2026-01-06 14:05,Doomscroll Loop
+2026-01-06 15:05,Doomscroll Loop
+2026-01-06 16:05,Doomscroll Loop
+2026-01-06 17:05,Doomscroll Loop
+2026-01-06 18:00,Social Feed
+2026-01-06 18:05,Doomscroll Loop
+2026-01-06 19:05,Doomscroll Loop
+2026-01-06 19:30,Social Feed
+2026-01-06 19:35,Doomscroll Loop
+2026-01-06 20:35,Doomscroll Loop
+2026-01-06 21:35,Doomscroll Loop
+2026-01-06 22:35,Rest
+2026-01-06 22:40,Doomscroll Loop
+2026-01-06 22:50,Quick Check
+2026-01-06 22:55,Quick Check
+2026-01-07 07:00,Rest
+2026-01-07 07:10,Quick Check
+2026-01-07 07:20,Social Feed
+2026-01-07 07:30,Doomscroll Loop
+2026-01-07 08:10,Rest
+2026-01-07 08:15,Social Feed
+2026-01-07 08:20,Doomscroll Loop
+2026-01-07 08:45,Rest
+2026-01-07 08:50,Doomscroll Loop
+2026-01-07 09:00,Social Feed
+2026-01-07 09:10,Doomscroll Loop
+2026-01-07 09:15,Quick Check
+2026-01-07 09:20,Deep Work
+2026-01-07 09:30,Social Feed
+2026-01-07 09:40,Doomscroll Loop
+2026-01-07 10:40,Doomscroll Loop
+2026-01-07 10:50,Quick Check
+2026-01-07 10:55,Social Feed
+2026-01-07 11:00,Doomscroll Loop
+2026-01-07 11:40,Social Feed
+2026-01-07 11:45,Doomscroll Loop
+2026-01-07 11:50,Quick Check
+2026-01-07 11:55,Deep Work
+2026-01-07 12:15,Social Feed
+2026-01-07 12:25,Doomscroll Loop
+2026-01-07 12:30,Rest
+2026-01-07 12:35,Deep Work
+2026-01-07 12:45,Quick Check
+2026-01-07 12:50,Social Feed
+2026-01-07 13:00,Doomscroll Loop
+2026-01-07 13:55,Social Feed
+2026-01-07 14:00,Doomscroll Loop
+2026-01-07 14:10,Social Feed
+2026-01-07 14:15,Deep Work
+2026-01-07 14:20,Social Feed
+2026-01-07 14:25,Doomscroll Loop
+2026-01-07 15:25,Doomscroll Loop
+2026-01-07 15:40,Deep Work
+2026-01-07 15:45,Quick Check
+2026-01-07 15:55,Doomscroll Loop
+2026-01-07 16:00,Social Feed
+2026-01-07 16:05,Doomscroll Loop
+2026-01-07 17:05,Doomscroll Loop
+2026-01-07 18:05,Doomscroll Loop
+2026-01-07 18:35,Social Feed
+2026-01-07 18:40,Doomscroll Loop
+2026-01-07 19:40,Doomscroll Loop
+2026-01-07 20:40,Doomscroll Loop
+2026-01-07 21:00,Deep Work
+2026-01-07 21:05,Doomscroll Loop
+2026-01-07 21:25,Social Feed
+2026-01-07 21:40,Doomscroll Loop
+2026-01-07 22:40,Doomscroll Loop
+2026-01-07 22:55,Doomscroll Loop
+2026-01-08 07:00,Rest
+2026-01-08 07:05,Social Feed
+2026-01-08 07:10,Doomscroll Loop
+2026-01-08 08:10,Doomscroll Loop
+2026-01-08 09:10,Doomscroll Loop
+2026-01-08 10:10,Social Feed
+2026-01-08 10:15,Doomscroll Loop
+2026-01-08 11:15,Doomscroll Loop
+2026-01-08 12:15,Doomscroll Loop
+2026-01-08 12:25,Rest
+2026-01-08 12:30,Doomscroll Loop
+2026-01-08 13:30,Doomscroll Loop
+2026-01-08 14:30,Doomscroll Loop
+2026-01-08 14:55,Social Feed
+2026-01-08 15:00,Rest
+2026-01-08 15:05,Quick Check
+2026-01-08 15:15,Social Feed
+2026-01-08 15:20,Rest
+2026-01-08 15:25,Quick Check
+2026-01-08 15:30,Social Feed
+2026-01-08 15:35,Doomscroll Loop
+2026-01-08 16:25,Rest
+2026-01-08 16:35,Quick Check
+2026-01-08 16:45,Social Feed
+2026-01-08 17:00,Doomscroll Loop
+2026-01-08 17:05,Rest
+2026-01-08 17:10,Quick Check
+2026-01-08 17:20,Social Feed
+2026-01-08 17:30,Deep Work
+2026-01-08 17:40,Social Feed
+2026-01-08 17:50,Doomscroll Loop
+2026-01-08 18:50,Doomscroll Loop
+2026-01-08 19:50,Doomscroll Loop
+2026-01-08 20:50,Doomscroll Loop
+2026-01-08 21:50,Doomscroll Loop
+2026-01-08 22:50,Doomscroll Loop
+2026-01-08 22:55,Doomscroll Loop
+2026-01-09 07:00,Rest
+2026-01-09 07:05,Social Feed
+2026-01-09 07:25,Doomscroll Loop
+2026-01-09 08:25,Doomscroll Loop
+2026-01-09 08:45,Rest
+2026-01-09 08:50,Doomscroll Loop
+2026-01-09 09:50,Doomscroll Loop
+2026-01-09 10:50,Doomscroll Loop
+2026-01-09 11:50,Doomscroll Loop
+2026-01-09 12:00,Quick Check
+2026-01-09 12:05,Deep Work
+2026-01-09 12:30,Social Feed
+2026-01-09 12:45,Doomscroll Loop
+2026-01-09 12:50,Rest
+2026-01-09 12:55,Doomscroll Loop
+2026-01-09 13:55,Doomscroll Loop
+2026-01-09 14:05,Social Feed
+2026-01-09 14:10,Doomscroll Loop
+2026-01-09 15:10,Doomscroll Loop
+2026-01-09 16:10,Doomscroll Loop
+2026-01-09 16:20,Rest
+2026-01-09 16:25,Quick Check
+2026-01-09 16:30,Social Feed
+2026-01-09 16:40,Rest
+2026-01-09 16:45,Quick Check
+2026-01-09 16:50,Doomscroll Loop
+2026-01-09 17:30,Rest
+2026-01-09 17:40,Quick Check
+2026-01-09 17:50,Social Feed
+2026-01-09 18:05,Doomscroll Loop
+2026-01-09 19:00,Deep Work
+2026-01-09 19:05,Quick Check
+2026-01-09 19:10,Rest
+2026-01-09 19:20,Doomscroll Loop
+2026-01-09 19:30,Rest
+2026-01-09 19:35,Social Feed
+2026-01-09 19:40,Doomscroll Loop
+2026-01-09 20:40,Doomscroll Loop
+2026-01-09 21:40,Doomscroll Loop
+2026-01-09 22:40,Doomscroll Loop
+2026-01-09 22:45,Social Feed
+2026-01-09 22:50,Doomscroll Loop
+2026-01-09 22:55,Doomscroll Loop
+2026-01-10 07:00,Rest
+2026-01-10 07:05,Social Feed
+2026-01-10 07:10,Doomscroll Loop
+2026-01-10 08:10,Rest
+2026-01-10 08:20,Social Feed
+2026-01-10 08:25,Doomscroll Loop
+2026-01-10 08:35,Rest
+2026-01-10 08:40,Social Feed
+2026-01-10 08:45,Doomscroll Loop
+2026-01-10 08:55,Quick Check
+2026-01-10 09:00,Deep Work
+2026-01-10 09:15,Social Feed
+2026-01-10 09:20,Rest
+2026-01-10 09:25,Doomscroll Loop
+2026-01-10 10:25,Doomscroll Loop
+2026-01-10 11:25,Social Feed
+2026-01-10 11:30,Doomscroll Loop
+2026-01-10 12:30,Doomscroll Loop
+2026-01-10 12:40,Quick Check
+2026-01-10 12:45,Doomscroll Loop
+2026-01-10 13:35,Social Feed
+2026-01-10 13:45,Doomscroll Loop
+2026-01-10 14:10,Rest
+2026-01-10 14:25,Social Feed
+2026-01-10 14:30,Doomscroll Loop
+2026-01-10 14:35,Rest
+2026-01-10 14:40,Deep Work
+2026-01-10 14:50,Quick Check
+2026-01-10 15:00,Deep Work
+2026-01-10 15:25,Quick Check
+2026-01-10 15:30,Deep Work
+2026-01-10 15:35,Social Feed
+2026-01-10 15:40,Doomscroll Loop
+2026-01-10 16:15,Quick Check
+2026-01-10 16:20,Doomscroll Loop
+2026-01-10 16:25,Rest
+2026-01-10 16:35,Quick Check
+2026-01-10 16:40,Social Feed
+2026-01-10 16:45,Doomscroll Loop
+2026-01-10 17:10,Quick Check
+2026-01-10 17:15,Doomscroll Loop
+2026-01-10 17:20,Quick Check
+2026-01-10 17:25,Doomscroll Loop
+2026-01-10 18:25,Doomscroll Loop
+2026-01-10 19:25,Doomscroll Loop
+2026-01-10 20:25,Doomscroll Loop
+2026-01-10 21:20,Rest
+2026-01-10 21:25,Quick Check
+2026-01-10 21:30,Social Feed
+2026-01-10 21:35,Doomscroll Loop
+2026-01-10 21:55,Quick Check
+2026-01-10 22:05,Social Feed
+2026-01-10 22:15,Doomscroll Loop
+2026-01-10 22:55,Doomscroll Loop
+2026-01-11 07:00,Rest
+2026-01-11 07:05,Social Feed
+2026-01-11 07:10,Doomscroll Loop
+2026-01-11 07:45,Rest
+2026-01-11 07:55,Social Feed
+2026-01-11 08:00,Rest
+2026-01-11 08:05,Doomscroll Loop
+2026-01-11 08:45,Deep Work
+2026-01-11 09:25,Social Feed
+2026-01-11 09:30,Doomscroll Loop
+2026-01-11 09:55,Deep Work
+2026-01-11 10:00,Quick Check
+2026-01-11 10:10,Doomscroll Loop
+2026-01-11 11:10,Doomscroll Loop
+2026-01-11 11:30,Deep Work
+2026-01-11 11:40,Doomscroll Loop
+2026-01-11 12:40,Doomscroll Loop
+2026-01-11 13:00,Rest
+2026-01-11 13:05,Quick Check
+2026-01-11 13:20,Social Feed
+2026-01-11 13:30,Doomscroll Loop
+2026-01-11 14:15,Social Feed
+2026-01-11 14:20,Doomscroll Loop
+2026-01-11 15:05,Rest
+2026-01-11 15:10,Quick Check
+2026-01-11 15:25,Doomscroll Loop
+2026-01-11 15:35,Deep Work
+2026-01-11 15:45,Rest
+2026-01-11 15:50,Doomscroll Loop
+2026-01-11 16:10,Quick Check
+2026-01-11 16:15,Doomscroll Loop
+2026-01-11 17:15,Doomscroll Loop
+2026-01-11 17:40,Rest
+2026-01-11 17:45,Doomscroll Loop
+2026-01-11 18:35,Social Feed
+2026-01-11 18:40,Doomscroll Loop
+2026-01-11 19:10,Social Feed
+2026-01-11 19:15,Doomscroll Loop
+2026-01-11 19:20,Rest
+2026-01-11 19:25,Social Feed
+2026-01-11 19:30,Doomscroll Loop
+2026-01-11 20:30,Doomscroll Loop
+2026-01-11 21:15,Rest
+2026-01-11 21:25,Social Feed
+2026-01-11 21:30,Quick Check
+2026-01-11 21:40,Social Feed
+2026-01-11 21:45,Rest
+2026-01-11 21:50,Deep Work
+2026-01-11 21:55,Quick Check
+2026-01-11 22:00,Rest
+2026-01-11 22:10,Doomscroll Loop
+2026-01-11 22:25,Quick Check
+2026-01-11 22:35,Doomscroll Loop
+2026-01-11 22:55,Doomscroll Loop
+2026-01-12 07:00,Rest
+2026-01-12 07:05,Doomscroll Loop
+2026-01-12 07:20,Quick Check
+2026-01-12 07:25,Social Feed
+2026-01-12 07:35,Rest
+2026-01-12 07:40,Doomscroll Loop
+2026-01-12 07:55,Social Feed
+2026-01-12 08:10,Doomscroll Loop
+2026-01-12 08:50,Quick Check
+2026-01-12 09:05,Social Feed
+2026-01-12 09:10,Doomscroll Loop
+2026-01-12 09:15,Rest
+2026-01-12 09:20,Doomscroll Loop
+2026-01-12 10:20,Doomscroll Loop
+2026-01-12 10:25,Quick Check
+2026-01-12 10:45,Rest
+2026-01-12 11:00,Doomscroll Loop
+2026-01-12 12:00,Doomscroll Loop
+2026-01-12 13:00,Doomscroll Loop
+2026-01-12 13:10,Social Feed
+2026-01-12 13:20,Doomscroll Loop
+2026-01-12 14:20,Doomscroll Loop
+2026-01-12 14:35,Deep Work
+2026-01-12 14:45,Quick Check
+2026-01-12 14:55,Social Feed
+2026-01-12 15:05,Rest
+2026-01-12 15:10,Social Feed
+2026-01-12 15:15,Quick Check
+2026-01-12 15:20,Doomscroll Loop
+2026-01-12 15:40,Social Feed
+2026-01-12 15:45,Doomscroll Loop
+2026-01-12 16:40,Rest
+2026-01-12 16:45,Doomscroll Loop
+2026-01-12 17:15,Social Feed
+2026-01-12 17:20,Doomscroll Loop
+2026-01-12 18:20,Doomscroll Loop
+2026-01-12 18:25,Deep Work
+2026-01-12 18:50,Quick Check
+2026-01-12 18:55,Social Feed
+2026-01-12 19:00,Doomscroll Loop
+2026-01-12 20:00,Doomscroll Loop
+2026-01-12 20:05,Quick Check
+2026-01-12 20:10,Doomscroll Loop
+2026-01-12 20:25,Social Feed
+2026-01-12 20:45,Doomscroll Loop
+2026-01-12 20:50,Quick Check
+2026-01-12 21:00,Social Feed
+2026-01-12 21:05,Doomscroll Loop
+2026-01-12 22:05,Doomscroll Loop
+2026-01-12 22:55,Doomscroll Loop
+2026-01-13 07:00,Rest
+2026-01-13 07:05,Social Feed
+2026-01-13 07:10,Doomscroll Loop
+2026-01-13 07:25,Deep Work
+2026-01-13 07:40,Rest
+2026-01-13 07:45,Social Feed
+2026-01-13 07:50,Doomscroll Loop
+2026-01-13 08:25,Quick Check
+2026-01-13 08:30,Social Feed
+2026-01-13 08:35,Doomscroll Loop
+2026-01-13 08:45,Social Feed
+2026-01-13 09:05,Doomscroll Loop
+2026-01-13 10:05,Doomscroll Loop
+2026-01-13 10:25,Rest
+2026-01-13 10:30,Deep Work
+2026-01-13 10:35,Social Feed
+2026-01-13 10:50,Doomscroll Loop
+2026-01-13 11:10,Quick Check
+2026-01-13 11:15,Social Feed
+2026-01-13 11:25,Doomscroll Loop
+2026-01-13 11:30,Quick Check
+2026-01-13 11:40,Doomscroll Loop
+2026-01-13 11:55,Social Feed
+2026-01-13 12:00,Doomscroll Loop
+2026-01-13 13:00,Doomscroll Loop
+2026-01-13 14:00,Deep Work
+2026-01-13 14:05,Quick Check
+2026-01-13 14:10,Deep Work
+2026-01-13 14:25,Social Feed
+2026-01-13 14:30,Doomscroll Loop
+2026-01-13 15:30,Doomscroll Loop
+2026-01-13 15:45,Social Feed
+2026-01-13 15:55,Doomscroll Loop
+2026-01-13 16:55,Doomscroll Loop
+2026-01-13 17:15,Social Feed
+2026-01-13 17:30,Doomscroll Loop
+2026-01-13 18:30,Doomscroll Loop
+2026-01-13 19:30,Doomscroll Loop
+2026-01-13 20:20,Social Feed
+2026-01-13 20:30,Quick Check
+2026-01-13 20:35,Social Feed
+2026-01-13 20:40,Doomscroll Loop
+2026-01-13 21:40,Doomscroll Loop
+2026-01-13 22:40,Doomscroll Loop
+2026-01-13 22:55,Doomscroll Loop
+2026-01-14 07:00,Rest
+2026-01-14 07:05,Deep Work
+2026-01-14 07:45,Quick Check
+2026-01-14 07:50,Social Feed
+2026-01-14 07:55,Doomscroll Loop
+2026-01-14 08:15,Social Feed
+2026-01-14 08:25,Doomscroll Loop
+2026-01-14 08:35,Social Feed
+2026-01-14 08:40,Doomscroll Loop
+2026-01-14 08:55,Quick Check
+2026-01-14 09:00,Social Feed
+2026-01-14 09:05,Doomscroll Loop
+2026-01-14 10:05,Doomscroll Loop
+2026-01-14 10:30,Quick Check
+2026-01-14 10:40,Social Feed
+2026-01-14 10:50,Rest
+2026-01-14 10:55,Quick Check
+2026-01-14 11:00,Doomscroll Loop
+2026-01-14 11:20,Rest
+2026-01-14 11:25,Doomscroll Loop
+2026-01-14 12:25,Doomscroll Loop
+2026-01-14 13:25,Doomscroll Loop
+2026-01-14 14:25,Doomscroll Loop
+2026-01-14 14:45,Deep Work
+2026-01-14 15:05,Quick Check
+2026-01-14 15:10,Doomscroll Loop
+2026-01-14 15:15,Rest
+2026-01-14 15:25,Social Feed
+2026-01-14 15:30,Doomscroll Loop
+2026-01-14 15:40,Deep Work
+2026-01-14 15:50,Quick Check
+2026-01-14 15:55,Deep Work
+2026-01-14 16:40,Rest
+2026-01-14 16:45,Doomscroll Loop
+2026-01-14 16:50,Quick Check
+2026-01-14 17:00,Doomscroll Loop
+2026-01-14 17:30,Quick Check
+2026-01-14 17:35,Social Feed
+2026-01-14 17:40,Rest
+2026-01-14 17:45,Quick Check
+2026-01-14 17:50,Social Feed
+2026-01-14 18:00,Quick Check
+2026-01-14 18:05,Social Feed
+2026-01-14 18:10,Doomscroll Loop
+2026-01-14 19:00,Social Feed
+2026-01-14 19:10,Doomscroll Loop
+2026-01-14 19:30,Social Feed
+2026-01-14 19:35,Doomscroll Loop
+2026-01-14 20:15,Rest
+2026-01-14 20:20,Quick Check
+2026-01-14 20:25,Doomscroll Loop
+2026-01-14 21:00,Rest
+2026-01-14 21:05,Quick Check
+2026-01-14 21:15,Social Feed
+2026-01-14 21:25,Doomscroll Loop
+2026-01-14 21:45,Deep Work
+2026-01-14 22:15,Social Feed
+2026-01-14 22:25,Doomscroll Loop
+2026-01-14 22:55,Doomscroll Loop
+2026-01-15 07:00,Rest
+2026-01-15 07:05,Deep Work
+2026-01-15 07:10,Quick Check
+2026-01-15 07:15,Social Feed
+2026-01-15 07:25,Doomscroll Loop
+2026-01-15 08:25,Doomscroll Loop
+2026-01-15 08:55,Social Feed
+2026-01-15 09:10,Doomscroll Loop
+2026-01-15 10:10,Doomscroll Loop
+2026-01-15 10:20,Social Feed
+2026-01-15 10:30,Deep Work
+2026-01-15 11:00,Rest
+2026-01-15 11:15,Social Feed
+2026-01-15 11:30,Rest
+2026-01-15 11:35,Doomscroll Loop
+2026-01-15 11:45,Deep Work
+2026-01-15 11:50,Quick Check
+2026-01-15 12:00,Social Feed
+2026-01-15 12:05,Doomscroll Loop
+2026-01-15 13:05,Doomscroll Loop
+2026-01-15 13:45,Social Feed
+2026-01-15 13:50,Doomscroll Loop
+2026-01-15 13:55,Social Feed
+2026-01-15 14:00,Deep Work
+2026-01-15 14:05,Social Feed
+2026-01-15 14:20,Doomscroll Loop
+2026-01-15 15:20,Doomscroll Loop
+2026-01-15 15:50,Rest
+2026-01-15 15:55,Doomscroll Loop
+2026-01-15 16:55,Doomscroll Loop
+2026-01-15 17:55,Doomscroll Loop
+2026-01-15 18:40,Social Feed
+2026-01-15 18:45,Doomscroll Loop
+2026-01-15 19:20,Rest
+2026-01-15 19:25,Doomscroll Loop
+2026-01-15 19:45,Quick Check
+2026-01-15 19:50,Social Feed
+2026-01-15 20:05,Doomscroll Loop
+2026-01-15 21:05,Doomscroll Loop
+2026-01-15 22:05,Doomscroll Loop
+2026-01-15 22:55,Doomscroll Loop
+2026-01-16 07:00,Rest
+2026-01-16 07:10,Social Feed
+2026-01-16 07:15,Doomscroll Loop
+2026-01-16 08:15,Doomscroll Loop
+2026-01-16 09:15,Doomscroll Loop
+2026-01-16 09:25,Deep Work
+2026-01-16 09:30,Quick Check
+2026-01-16 09:35,Social Feed
+2026-01-16 09:45,Doomscroll Loop
+2026-01-16 10:45,Quick Check
+2026-01-16 10:50,Doomscroll Loop
+2026-01-16 11:25,Rest
+2026-01-16 11:35,Doomscroll Loop
+2026-01-16 12:00,Quick Check
+2026-01-16 12:05,Doomscroll Loop
+2026-01-16 13:05,Doomscroll Loop
+2026-01-16 13:45,Quick Check
+2026-01-16 13:50,Social Feed
+2026-01-16 13:55,Quick Check
+2026-01-16 14:25,Social Feed
+2026-01-16 14:30,Quick Check
+2026-01-16 14:35,Doomscroll Loop
+2026-01-16 15:35,Doomscroll Loop
+2026-01-16 15:50,Social Feed
+2026-01-16 15:55,Doomscroll Loop
+2026-01-16 16:55,Doomscroll Loop
+2026-01-16 17:55,Doomscroll Loop
+2026-01-16 18:20,Social Feed
+2026-01-16 18:25,Doomscroll Loop
+2026-01-16 19:05,Social Feed
+2026-01-16 19:15,Doomscroll Loop
+2026-01-16 20:15,Doomscroll Loop
+2026-01-16 20:20,Social Feed
+2026-01-16 20:30,Doomscroll Loop
+2026-01-16 20:35,Rest
+2026-01-16 20:45,Social Feed
+2026-01-16 20:55,Doomscroll Loop
+2026-01-16 21:55,Rest
+2026-01-16 22:05,Quick Check
+2026-01-16 22:15,Doomscroll Loop
+2026-01-16 22:55,Doomscroll Loop
+2026-01-17 07:00,Rest
+2026-01-17 07:10,Social Feed
+2026-01-17 07:15,Doomscroll Loop
+2026-01-17 08:00,Quick Check
+2026-01-17 08:05,Deep Work
+2026-01-17 08:10,Social Feed
+2026-01-17 08:25,Doomscroll Loop
+2026-01-17 09:25,Doomscroll Loop
+2026-01-17 10:25,Doomscroll Loop
+2026-01-17 11:25,Doomscroll Loop
+2026-01-17 12:05,Deep Work
+2026-01-17 12:10,Rest
+2026-01-17 12:20,Quick Check
+2026-01-17 12:25,Social Feed
+2026-01-17 12:30,Doomscroll Loop
+2026-01-17 13:05,Rest
+2026-01-17 13:10,Social Feed
+2026-01-17 13:25,Doomscroll Loop
+2026-01-17 13:35,Social Feed
+2026-01-17 13:40,Doomscroll Loop
+2026-01-17 14:15,Social Feed
+2026-01-17 14:20,Doomscroll Loop
+2026-01-17 15:00,Quick Check
+2026-01-17 15:05,Doomscroll Loop
+2026-01-17 16:00,Social Feed
+2026-01-17 16:05,Doomscroll Loop
+2026-01-17 17:05,Doomscroll Loop
+2026-01-17 17:10,Social Feed
+2026-01-17 17:20,Doomscroll Loop
+2026-01-17 17:30,Rest
+2026-01-17 17:35,Quick Check
+2026-01-17 17:40,Social Feed
+2026-01-17 17:45,Doomscroll Loop
+2026-01-17 18:45,Doomscroll Loop
+2026-01-17 19:45,Doomscroll Loop
+2026-01-17 20:45,Doomscroll Loop
+2026-01-17 21:45,Doomscroll Loop
+2026-01-17 22:00,Rest
+2026-01-17 22:05,Doomscroll Loop
+2026-01-17 22:55,Doomscroll Loop
+2026-01-18 07:00,Rest
+2026-01-18 07:15,Quick Check
+2026-01-18 07:20,Social Feed
+2026-01-18 07:35,Doomscroll Loop
+2026-01-18 07:45,Quick Check
+2026-01-18 07:50,Deep Work
+2026-01-18 07:55,Quick Check
+2026-01-18 08:00,Social Feed
+2026-01-18 08:05,Quick Check
+2026-01-18 08:10,Social Feed
+2026-01-18 08:25,Doomscroll Loop
+2026-01-18 09:25,Doomscroll Loop
+2026-01-18 09:40,Quick Check
+2026-01-18 09:50,Social Feed
+2026-01-18 10:00,Doomscroll Loop
+2026-01-18 11:00,Doomscroll Loop
+2026-01-18 12:00,Doomscroll Loop
+2026-01-18 13:00,Doomscroll Loop
+2026-01-18 13:45,Quick Check
+2026-01-18 13:50,Social Feed
+2026-01-18 13:55,Doomscroll Loop
+2026-01-18 14:55,Doomscroll Loop
+2026-01-18 15:55,Doomscroll Loop
+2026-01-18 16:55,Doomscroll Loop
+2026-01-18 17:15,Deep Work
+2026-01-18 17:30,Social Feed
+2026-01-18 17:40,Doomscroll Loop
+2026-01-18 17:55,Social Feed
+2026-01-18 18:15,Doomscroll Loop
+2026-01-18 19:05,Rest
+2026-01-18 19:10,Social Feed
+2026-01-18 19:15,Doomscroll Loop
+2026-01-18 20:15,Doomscroll Loop
+2026-01-18 20:30,Rest
+2026-01-18 20:45,Doomscroll Loop
+2026-01-18 21:45,Doomscroll Loop
+2026-01-18 22:30,Social Feed
+2026-01-18 22:35,Doomscroll Loop
+2026-01-18 22:55,Doomscroll Loop
